@@ -8,7 +8,6 @@ import {
 } from 'karabiner.ts'
 import apps from "./apps";
 import emacsRules from "./emacsRules";
-import chromeRules from './chromeRule';
 import { symbolMode, f14ToCmdAltCtrlRule, f13ToHyperRule, cmdTab } from "./common";
 
 
@@ -35,6 +34,5 @@ writeToProfile('personal', [
         map('t', '⌃').to('k', '⌘'),
     ]),
 
-    ...emacsRules,
-    ...chromeRules
+    ...emacsRules
 ])
