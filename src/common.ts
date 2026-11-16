@@ -26,6 +26,10 @@ export const f14ToCmdAltCtrlRule = rule('F14 → Cmd+Alt+Ctrl').manipulators([
     map('f14', '⇧').toHyper()
 ])
 
+export const f13ToHyperRule = rule('F13 → Hyper').manipulators([
+    map('f13').toHyper()
+])
+
 export const cmdTab = rule('⌘+tab → none').manipulators([
     map('tab', ['⌘']).toNone()
 ])

@@ -9,12 +9,13 @@ import {
 import apps from "./apps";
 import emacsRules from "./emacsRules";
 import chromeRules from './chromeRule';
-import { symbolMode, f14ToCmdAltCtrlRule, cmdTab } from "./common";
+import { symbolMode, f14ToCmdAltCtrlRule, f13ToHyperRule, cmdTab } from "./common";
 
 
 writeToProfile('personal', [
     //symbolMode,
     f14ToCmdAltCtrlRule,
+    f13ToHyperRule,
     //cmdTab,
 
     rule('[Jetbrains] Basic keys', ifApp(apps.jetbrains)).manipulators([
