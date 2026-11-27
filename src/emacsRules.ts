@@ -35,7 +35,8 @@ const unlessApps = ifApp([
     apps.ghostty,
     apps.vscode,
     apps.vnc,
-    apps.jumpdesktop
+    apps.jumpdesktop,
+    apps.obsidian, // Obsidian 側は Emacs text editor / Sequence Hotkeys プラグインで処理する
 ]).unless()
 
 

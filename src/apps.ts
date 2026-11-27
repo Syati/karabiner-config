@@ -10,7 +10,8 @@ const apps = {
     vnc: /^com\.apple\.ScreenSharing$/,
     universalcontrol: /^com\.apple\.universalcontrol$/,
     ghostty: /^com\.mitchellh\.ghostty$/,
-    jumpdesktop: /^com\.p5sys\.jump\.mac\.viewer$/
+    jumpdesktop: /^com\.p5sys\.jump\.mac\.viewer$/,
+    obsidian: /^md\.obsidian$/
 }
 
 export default apps

@@ -26,6 +26,12 @@ writeToProfile('personal', [
     ]),
 
 
+    // Emacs text editor の keyboard-quit はエディタ内でしか効かないため、
+    // C-g をそのまま送った後に Escape も送り、モーダル（Quick switcher 等）も閉じられるようにする
+    rule('[Obsidian] Basic keys', ifApp(apps.obsidian)).manipulators([
+        map('g', '⌃').to('g', '⌃').to('⎋'),
+    ]),
+
     rule('[Figma] Basic keys', ifApp(apps.figma)).manipulators([
         map('t', '⌃').to('/', '⌘'),
     ]),
