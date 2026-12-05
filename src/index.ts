@@ -17,6 +17,12 @@ writeToProfile('personal', [
     f13ToHyperRule,
     //cmdTab,
 
+    // Jump Desktop では ⌃\\ をそのままリモートに届ける。
+    // それ以外ではホストの「次の入力ソース」に割り当てた ⌃⌥\\ に変換する
+    rule('Input source', ifApp(apps.jumpdesktop).unless()).manipulators([
+        map('\\', '⌃').to('\\', ['⌃', '⌥']),
+    ]),
+
     rule('[Jetbrains] Basic keys', ifApp(apps.jetbrains)).manipulators([
         map('g', '⌃').to('⎋'),
     ]),
